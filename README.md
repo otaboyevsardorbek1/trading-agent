@@ -46,19 +46,24 @@ A machine learning-powered trading agent that analyzes market data, generates tr
 
 1. Clone the repository:
 ```
-git clone https://github.com/yourusername/tradingagent.git
-cd tradingagent
+git clone https://github.com/netmstnet/trading-agent.git
+cd trading-agent
 ```
 
 2. Create and activate a virtual environment:
 ```
-python -m venv venv
+python3 -m venv venv
 source venv/bin/activate  # On Windows: venv\Scripts\activate
+OR
+uv venv --python=3.12 .venv
+. .venv/bin/activate
 ```
 
 3. Install dependencies:
 ```
 pip install -r requirements.txt
+OR
+uv pip install -r requirements.txt
 ```
 
 4. Set up environment variables:
